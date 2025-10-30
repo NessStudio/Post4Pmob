@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.nemesis.laprakpmob4.MainActivity"
+    android:background="@drawable/bg">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+    <TextView
+        android:id="@+id/heading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:textAlignment="center"
+        android:layout_marginBottom="30dp"
+        android:textSize="15dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:text="DATA KEWARGANEGARAAN INDONESIA"/>
+
+
+
+    <EditText
+        android:id="@+id/isinama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="7dp"
+        android:hint="Nama Lengkap"
+        android:padding="8dp"
+        android:textColorHint="@color/gray"
+        android:background="@drawable/border"/>
+
+    <EditText
+        android:id="@+id/isinik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="7dp"
+        android:hint="NIK"
+        android:padding="8dp"
+        android:inputType="number"
+        android:textColorHint="@color/gray"
+        android:background="@drawable/border"/>
+
+    <EditText
+        android:id="@+id/isikab"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="7dp"
+        android:hint="Kabupaten"
+        android:padding="8dp"
+        android:textColorHint="@color/gray"
+        android:background="@drawable/border"/>
+
+    <EditText
+        android:id="@+id/isikec"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="7dp"
+        android:hint="Kecamatan"
+        android:padding="8dp"
+        android:textColorHint="@color/gray"
+        android:background="@drawable/border"/>
+
+    <EditText
+        android:id="@+id/isidesa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="7dp"
+        android:hint="Desa"
+        android:padding="8dp"
+        android:textColorHint="@color/gray"
+        android:background="@drawable/border"/>
+
+    <EditText
+        android:id="@+id/isirt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="7dp"
+        android:hint="RT"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="@color/gray"
+        android:background="@drawable/border"/>
+
+    <EditText
+        android:id="@+id/isirw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="7dp"
+        android:hint="RW"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="@color/gray"
+        android:background="@drawable/border"/>
+
+    <TextView
+        android:id="@+id/jenisKelamin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:textSize="15dp"
+        android:textColor="@color/black"
+        android:text="Jenis Kelamin : "/>
+
+
+    <RadioGroup
+        android:id="@+id/isigender"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="-10dp"
+        android:orientation="horizontal">
+        <RadioButton
+            android:id="@+id/rdb1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:layout_marginRight="50dp"
+            android:textColor="@color/black"
+            android:buttonTint="@color/white"
+            android:text="Laki-laki" />
+        <RadioButton
+            android:id="@+id/rdb2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:textColor="@color/black"
+            android:buttonTint="@color/white"
+            android:text="Perempuan" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:textSize="15dp"
+        android:textColor="@color/black"
+        android:text="Status Pernikahan : "/>
+
+    <Spinner
+        android:id="@+id/isistatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:textSize="15dp"
+        android:textColor="@color/black"
+        android:text="Status Pernikahan : "
+        android:spinnerMode="dropdown" />
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginTop="15dp"
+        android:text="Simpan Data"
+        android:padding="8dp"
+        android:textColor="@color/white"
+        android:textSize="15dp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/green"/>
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginTop="5dp"
+        android:text="Reset Data"
+        android:padding="8dp"
+        android:textColor="@color/white"
+        android:textSize="15dp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/red"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/output"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_marginEnd="14dp"
+                android:layout_marginTop="10dp"
+                android:textSize="13dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:text="Daftar Warga Negara : "/>
+
+            <TextView
+                android:id="@+id/data_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_marginEnd="14dp"
+                android:layout_marginTop="5dp"
+                android:textSize="12dp"
+                android:textColor="@color/black"
+                android:background="@drawable/border"
+                tools:text="1. John Doe (Laki-laki) - Menikah\nNIK : 1234567890\nAlamat : RT 01/RW 02, Dimana, Disitu, Disana" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+
